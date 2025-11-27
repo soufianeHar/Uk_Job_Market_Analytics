@@ -1,0 +1,17 @@
+# Ignore R history
+.Rhistory
+.RData
+.Rproj.user
+
+# Ignore processed data (optional)
+data/processed/
+
+# Ignore large files
+*.csv
+
+# But keep the raw dataset metadata
+!data/README.md
+
+# Ignore temporary files
+*.tmp
+*.bak

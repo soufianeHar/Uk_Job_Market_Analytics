@@ -1,0 +1,8 @@
+```{r}
+library(tidyverse)
+df <- read_csv("../data/cleanedData.csv")
+
+head(df)
+str(df)
+summary(df)
+
